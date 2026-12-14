@@ -17,6 +17,11 @@ export const SITE = {
 	locale: 'en_CA',
 	phoneDisplay: '(437) 967-5262',
 	phoneHref: 'tel:+14379675262',
+	whatsappDisplay: '+1 (437) 967-4358',
+	// wa.me link: digits only (country code + number), with a pre-filled greeting.
+	whatsappHref: `https://wa.me/14379674358?text=${encodeURIComponent(
+		"Hi Lester Pearson Limousine, I'd like to ask about booking a ride.",
+	)}`,
 	email: 'lesterb.limo@gmail.com',
 	serviceArea: 'Greater Toronto Area and beyond',
 	logo: '/images/lesterblimo-logo-white.webp',

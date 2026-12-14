@@ -8,7 +8,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 
 <SiteLayout
 	title="Contact Lester Pearson Limousine | Toronto Transportation"
-	description="Contact Lester Pearson Limousine by phone or email for airport, corporate, private, and group transportation questions in the Greater Toronto Area and beyond."
+	description="Contact Lester Pearson Limousine by phone, WhatsApp, or email for airport, corporate, private, and group transportation questions in the Greater Toronto Area and beyond."
 	image="/images/airport-chauffeur.jpg"
 	imageAlt="Chauffeur standing beside a black executive SUV at an airport terminal"
 >
@@ -17,7 +17,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 			eyebrow="Contact"
 			title="Let's Talk About"
 			accent="Your Transportation"
-			description="Call, email, or send your question using the form below. For trip pricing and availability, use the quote page to share your itinerary."
+			description="Call, message us on WhatsApp, email, or send your question using the form below. For trip pricing and availability, use the quote page to share your itinerary."
 			image="/images/airport-chauffeur.jpg"
 			imageAlt="Chauffeur standing beside a black executive SUV at an airport terminal"
 			compact
@@ -40,6 +40,13 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 							Phone
 						</dt>
 						<dd><a href={SITE.phoneHref}>{SITE.phoneDisplay}</a></dd>
+					</div>
+					<div>
+						<dt>
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 4.8 16A8.5 8.5 0 1 1 8 19.2l-4.5 1.3Z" /><path d="M9.2 8.6c.3-.6.9-.6 1.1 0l.6 1.4c.1.3 0 .6-.2.8l-.5.5a5.6 5.6 0 0 0 2.6 2.6l.5-.5c.2-.2.5-.3.8-.2l1.4.6c.6.2.6.8 0 1.1-.6.4-1.4.6-2.1.4A7.4 7.4 0 0 1 8.8 10.7c-.2-.7 0-1.5.4-2.1Z" /></svg>
+							WhatsApp
+						</dt>
+						<dd><a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer">{SITE.whatsappDisplay}</a></dd>
 					</div>
 					<div>
 						<dt>

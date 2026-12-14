@@ -1,5 +1,6 @@
 ---
 import { FOOTER_NAVIGATION, SITE } from '../config/site';
+import WhatsAppButton from './WhatsAppButton.astro';
 
 interface Props {
 	showMobileCallBar?: boolean;
@@ -35,6 +36,7 @@ const { showMobileCallBar = true } = Astro.props;
 				<h2>Contact</h2>
 				<dl>
 					<div><dt>Phone</dt><dd><a href={SITE.phoneHref}>{SITE.phoneDisplay}</a></dd></div>
+					<div><dt>WhatsApp</dt><dd><a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer">{SITE.whatsappDisplay}</a></dd></div>
 					<div><dt>Email</dt><dd><a href={`mailto:${SITE.email}`}>{SITE.email}</a></dd></div>
 					<div><dt>Service area</dt><dd>{SITE.serviceArea}</dd></div>
 				</dl>
@@ -51,6 +53,8 @@ const { showMobileCallBar = true } = Astro.props;
 		</div>
 	</div>
 </footer>
+
+<WhatsAppButton aboveCallBar={showMobileCallBar} />
 
 {showMobileCallBar && (
 	<a class="mobile-call-bar" href={SITE.phoneHref} aria-label={`Call ${SITE.name} at ${SITE.phoneDisplay}`} data-mobile-call-bar>
